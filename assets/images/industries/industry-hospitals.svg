@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Hospitals">
+  <rect width="500" height="320" rx="12" fill="#F0F5FA"/>
+  <rect x="140" y="56" width="220" height="214" rx="8" fill="#FFFFFF" stroke="#142D46" stroke-width="3"/>
+  <rect x="218" y="86" width="64" height="64" rx="10" fill="#142D46"/>
+  <path d="M244 98 H256 V112 H270 V124 H256 V138 H244 V124 H230 V112 H244 Z" fill="#C49A50"/>
+  <rect x="195" y="190" width="110" height="80" fill="#E2E8F0" stroke="#142D46" stroke-width="2"/>
+  <line x1="250" y1="190" x2="250" y2="270" stroke="#142D46" stroke-width="2"/>
+</svg>

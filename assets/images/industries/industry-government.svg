@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Government Projects">
+  <rect width="500" height="320" rx="12" fill="#EEF2F6"/>
+  <polygon points="110,124 250,58 390,124" fill="#142D46"/>
+  <rect x="125" y="124" width="250" height="14" fill="#C49A50"/>
+  <g fill="#142D46"><rect x="142" y="138" width="22" height="114"/><rect x="206" y="138" width="22" height="114"/><rect x="272" y="138" width="22" height="114"/><rect x="336" y="138" width="22" height="114"/></g>
+  <rect x="104" y="252" width="292" height="18" rx="3" fill="#142D46"/>
+</svg>

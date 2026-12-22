@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Capsule Elevator Illustration">
+  <rect width="600" height="420" rx="12" fill="#0F2337"/>
+  <!-- Vertical structural shaft lines -->
+  <line x1="230" y1="24" x2="230" y2="384" stroke="#2D5278" stroke-width="4"/>
+  <line x1="370" y1="24" x2="370" y2="384" stroke="#2D5278" stroke-width="4"/>
+  <!-- Panoramic capsule body -->
+  <rect x="215" y="72" width="170" height="260" rx="85" fill="#1D4368" stroke="#C49A50" stroke-width="4"/>
+  <rect x="235" y="96" width="130" height="212" rx="65" fill="#93C5FD" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <line x1="278" y1="100" x2="278" y2="304" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="322" y1="100" x2="322" y2="304" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="255" y="332" width="90" height="16" rx="8" fill="#C49A50"/>
+  <text x="300" y="404" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">CAPSULE ELEVATOR</text>
+</svg>

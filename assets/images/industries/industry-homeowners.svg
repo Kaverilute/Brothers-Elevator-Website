@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Individual Homeowners">
+  <rect width="500" height="320" rx="12" fill="#F5F7FA"/>
+  <polygon points="110,152 250,60 390,152" fill="#142D46"/>
+  <rect x="140" y="152" width="220" height="118" fill="#FFFFFF" stroke="#142D46" stroke-width="3"/>
+  <rect x="215" y="175" width="70" height="95" rx="4" fill="#142D46" stroke="#C49A50" stroke-width="2.5"/>
+  <rect x="228" y="188" width="44" height="60" fill="#DCE6F1"/>
+</svg>

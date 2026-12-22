@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /storage/
+Disallow: /installation/
+Disallow: /uploads/documents/
+
+Sitemap: https://brotherselevator.com/sitemap.xml

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Residential Buildings">
+  <rect width="500" height="320" rx="12" fill="#EEF2F6"/>
+  <rect x="130" y="54" width="140" height="216" rx="4" fill="#142D46"/>
+  <rect x="270" y="96" width="100" height="174" rx="4" fill="#1F4468"/>
+  <g fill="#C49A50"><rect x="154" y="80" width="24" height="24" rx="2"/><rect x="192" y="80" width="24" height="24" rx="2"/><rect x="230" y="80" width="24" height="24" rx="2"/>
+  <rect x="154" y="122" width="24" height="24" rx="2"/><rect x="192" y="122" width="24" height="24" rx="2"/><rect x="230" y="122" width="24" height="24" rx="2"/>
+  <rect x="154" y="164" width="24" height="24" rx="2"/><rect x="192" y="164" width="24" height="24" rx="2"/><rect x="230" y="164" width="24" height="24" rx="2"/></g>
+  <g fill="#E2E8F0"><rect x="292" y="122" width="22" height="22" rx="2"/><rect x="328" y="122" width="22" height="22" rx="2"/><rect x="292" y="164" width="22" height="22" rx="2"/><rect x="328" y="164" width="22" height="22" rx="2"/></g>
+  <rect x="100" y="270" width="300" height="8" rx="4" fill="#C49A50"/>
+</svg>

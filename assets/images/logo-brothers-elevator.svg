@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 52" width="260" height="52" role="img" aria-label="Brothers Elevator Logo">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#B0843B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="44" height="44" rx="8" fill="#142D46"/>
+  <rect x="11" y="11" width="11" height="30" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="26" y="11" width="11" height="30" rx="1.5" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  <path d="M16.5 19 L16.5 33 M13.5 22 L16.5 18.5 L19.5 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M31.5 33 L31.5 19 M28.5 30 L31.5 33.5 L34.5 30" stroke="#C49A50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="58" y="26" font-family="Montserrat, Arial, sans-serif" font-size="18" font-weight="700" fill="#142D46" letter-spacing="0.5">BROTHERS</text>
+  <text x="58" y="42" font-family="Montserrat, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C49A50" letter-spacing="3.2">ELEVATOR</text>
+</svg>

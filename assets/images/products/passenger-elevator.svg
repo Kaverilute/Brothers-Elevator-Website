@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Passenger Elevator Illustration">
+  <rect width="600" height="420" rx="12" fill="#EEF2F6"/>
+  <rect x="130" y="36" width="340" height="348" rx="8" fill="#142D46" stroke="#C49A50" stroke-width="3"/>
+  <rect x="165" y="72" width="270" height="312" fill="#1D4063"/>
+  <rect x="175" y="82" width="120" height="302" fill="#2A537C" stroke="#4D77A1" stroke-width="1.5"/>
+  <rect x="305" y="82" width="120" height="302" fill="#2A537C" stroke="#4D77A1" stroke-width="1.5"/>
+  <rect x="276" y="46" width="48" height="16" rx="3" fill="#0B1927" stroke="#C49A50" stroke-width="1.2"/>
+  <text x="300" y="58" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="10" font-weight="700" fill="#C49A50">04 ↑</text>
+  <rect x="490" y="185" width="26" height="58" rx="4" fill="#142D46" stroke="#C49A50" stroke-width="1.5"/>
+  <circle cx="503" cy="204" r="5" fill="#C49A50"/>
+  <circle cx="503" cy="224" r="5" fill="#FFFFFF" fill-opacity="0.6"/>
+  <text x="300" y="405" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#142D46">PASSENGER ELEVATOR</text>
+</svg>

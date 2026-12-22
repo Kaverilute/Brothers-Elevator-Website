@@ -1,0 +1,63 @@
+# Brothers Elevator - Apache Configuration
+Options -Indexes -MultiViews
+
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Protect sensitive files
+<FilesMatch "\.(sql|log|ini|env|bak|sh|lock|md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Optional Production HTTPS Redirect (uncomment or enable when SSL is active on brotherselevator.com)
+    # RewriteCond %{HTTPS} !=on
+    # RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
+    # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Block direct HTTP access to protected internal directories
+    RewriteRule ^(config|includes|database|storage)/ - [F,L]
+
+    # Dynamic XML Sitemap and Robots
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+    RewriteRule ^robots\.txt$ robots.php [L]
+
+    # Do not rewrite existing files or directories (including admin/)
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Clean Public Page Routes
+    RewriteRule ^about-us/?$ about-us.php [L,QSA]
+    RewriteRule ^products/?$ products.php [L,QSA]
+    RewriteRule ^products/([a-zA-Z0-9_-]+)/?$ product-details.php?slug=$1 [L,QSA]
+    RewriteRule ^services/?$ services.php [L,QSA]
+    RewriteRule ^services/([a-zA-Z0-9_-]+)/?$ service-details.php?slug=$1 [L,QSA]
+    RewriteRule ^industries/?$ industries.php [L,QSA]
+    RewriteRule ^projects/?$ projects.php [L,QSA]
+    RewriteRule ^projects/([a-zA-Z0-9_-]+)/?$ project-details.php?slug=$1 [L,QSA]
+    RewriteRule ^gallery/?$ gallery.php [L,QSA]
+    RewriteRule ^blog/?$ blog.php [L,QSA]
+    RewriteRule ^blog/([a-zA-Z0-9_-]+)/?$ blog-details.php?slug=$1 [L,QSA]
+    RewriteRule ^contact-us/?$ contact-us.php [L,QSA]
+    RewriteRule ^request-quote/?$ request-quote.php [L,QSA]
+    RewriteRule ^privacy-policy/?$ privacy-policy.php [L,QSA]
+    RewriteRule ^terms-and-conditions/?$ terms-and-conditions.php [L,QSA]
+
+    # Fallback custom CMS page or 404
+    RewriteRule ^([a-zA-Z0-9_-]+)/?$ page.php?slug=$1 [L,QSA]
+</IfModule>
+
+ErrorDocument 404 /404.php

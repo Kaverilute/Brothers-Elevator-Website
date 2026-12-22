@@ -1,0 +1,28 @@
+[08-Dec-2026 14:57:15 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'brothers_elevator'
+[08-Dec-2026 14:57:33 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'brothers_elevator'
+[08-Dec-2026 14:58:05 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'brothers_elevator'
+[08-Dec-2026 14:58:41 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'brothers_elevator'
+[08-Dec-2026 17:13:51 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:47 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:49 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:50 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:51 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:52 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:53 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:57 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:17:59 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:18:00 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[08-Dec-2026 17:18:01 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'127.0.0.1' (using password: NO)
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[12-Dec-2026 06:55:58 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [2002] Operation not permitted
+[16-Dec-2026 12:48:21 Asia/Kolkata] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'u641611770_brothers'@'localhost' (using password: YES)

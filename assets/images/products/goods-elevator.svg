@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Goods and Freight Elevator Illustration">
+  <rect width="600" height="420" rx="12" fill="#EDF1F5"/>
+  <rect x="100" y="48" width="400" height="328" rx="6" fill="#142D46" stroke="#C49A50" stroke-width="3"/>
+  <rect x="130" y="78" width="340" height="298" fill="#1E3A57"/>
+  <!-- Collapsible / heavy-duty industrial doors & cargo crate -->
+  <rect x="145" y="90" width="310" height="26" fill="#C49A50" fill-opacity="0.22" stroke="#C49A50" stroke-width="1.5"/>
+  <rect x="210" y="236" width="110" height="110" rx="4" fill="#C49A50"/>
+  <line x1="210" y1="265" x2="320" y2="265" stroke="#142D46" stroke-width="3"/>
+  <line x1="210" y1="315" x2="320" y2="315" stroke="#142D46" stroke-width="3"/>
+  <rect x="335" y="272" width="76" height="74" rx="4" fill="#D9B46F"/>
+  <rect x="180" y="346" width="240" height="16" rx="2" fill="#64748B"/>
+  <text x="300" y="404" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#142D46">GOODS / FREIGHT ELEVATOR</text>
+</svg>

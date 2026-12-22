@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="Modern Architectural Elevator Lobby">
+  <defs>
+    <linearGradient id="lobbyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E2236"/>
+      <stop offset="100%" stop-color="#1A3B5C"/>
+    </linearGradient>
+    <linearGradient id="steelPanel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#223E5B"/>
+      <stop offset="50%" stop-color="#2F5275"/>
+      <stop offset="100%" stop-color="#1E3852"/>
+    </linearGradient>
+    <linearGradient id="cabinLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7E7C4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#C49A50" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="floorReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10253B"/>
+      <stop offset="100%" stop-color="#091624"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="20" fill="url(#lobbyBg)"/>
+  <!-- Architectural wall ribs -->
+  <g stroke="#294D70" stroke-width="1.5" opacity="0.6">
+    <line x1="70" y1="40" x2="70" y2="440"/>
+    <line x1="115" y1="40" x2="115" y2="440"/>
+    <line x1="685" y1="40" x2="685" y2="440"/>
+    <line x1="730" y1="40" x2="730" y2="440"/>
+  </g>
+  <!-- Ceiling light soffit -->
+  <rect x="140" y="36" width="520" height="16" rx="4" fill="#173452"/>
+  <rect x="210" y="41" width="380" height="6" rx="3" fill="#C49A50" opacity="0.85"/>
+  <!-- Outer elevator portal frame -->
+  <rect x="190" y="76" width="420" height="364" rx="6" fill="url(#steelPanel)" stroke="#C49A50" stroke-width="2"/>
+  <!-- Inner reveal -->
+  <rect x="220" y="106" width="360" height="334" fill="#10253A"/>
+  <!-- Open cabin interior glow -->
+  <rect x="260" y="118" width="280" height="322" fill="#1A3550"/>
+  <rect x="275" y="122" width="250" height="18" rx="2" fill="url(#cabinLight)"/>
+  <!-- Cabin back wood/gold architectural accent -->
+  <rect x="330" y="146" width="140" height="250" fill="#234568"/>
+  <rect x="385" y="146" width="30" height="250" fill="#C49A50" opacity="0.35"/>
+  <!-- Handrail -->
+  <rect x="285" y="295" width="230" height="7" rx="3.5" fill="#C49A50"/>
+  <!-- Left & Right sliding doors -->
+  <rect x="224" y="110" width="54" height="330" fill="#2A4C6E" stroke="#3D658C" stroke-width="1"/>
+  <rect x="522" y="110" width="54" height="330" fill="#2A4C6E" stroke="#3D658C" stroke-width="1"/>
+  <!-- Floor indicator display above portal -->
+  <rect x="366" y="84" width="68" height="18" rx="3" fill="#0B1927" stroke="#C49A50" stroke-width="1"/>
+  <text x="400" y="97" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700" fill="#C49A50">G ↑</text>
+  <!-- Hall call button panel -->
+  <rect x="628" y="240" width="30" height="68" rx="4" fill="#0F2337" stroke="#C49A50" stroke-width="1.5"/>
+  <circle cx="643" cy="262" r="5.5" fill="none" stroke="#C49A50" stroke-width="1.5"/>
+  <polygon points="643,259 640,264 646,264" fill="#C49A50"/>
+  <circle cx="643" cy="286" r="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <polygon points="643,289 640,284 646,284" fill="#FFFFFF" opacity="0.7"/>
+  <!-- Marble floor reflection -->
+  <polygon points="0,440 800,440 800,560 0,560" fill="url(#floorReflect)"/>
+  <line x1="0" y1="440" x2="800" y2="440" stroke="#C49A50" stroke-width="2" stroke-opacity="0.65"/>
+  <polygon points="260,440 540,440 610,560 190,560" fill="#C49A50" opacity="0.08"/>
+</svg>

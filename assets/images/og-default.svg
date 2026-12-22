@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#142D46"/>
+  <rect x="70" y="70" width="1060" height="490" rx="16" fill="none" stroke="#C49A50" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(130, 180)">
+    <rect x="0" y="0" width="110" height="110" rx="16" fill="#1D3F61" stroke="#C49A50" stroke-width="2.5"/>
+    <rect x="24" y="22" width="26" height="66" rx="3" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+    <rect x="60" y="22" width="26" height="66" rx="3" fill="none" stroke="#C49A50" stroke-width="3.5"/>
+    <path d="M37 38 L37 72 M30 45 L37 37 L44 45" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M73 72 L73 38 M66 65 L73 73 L80 65" stroke="#C49A50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="145" y="48" font-family="Montserrat, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">BROTHERS ELEVATOR</text>
+    <text x="145" y="92" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500" fill="#C49A50">Elevating Standards. Moving Lives. | Nashik, Maharashtra</text>
+    <text x="145" y="155" font-family="Inter, Arial, sans-serif" font-size="22" fill="#D0D9E2">Passenger • Home • Goods • Hospital • Capsule • Hydraulic • Dumbwaiter</text>
+  </g>
+</svg>

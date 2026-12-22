@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Factories and Industries">
+  <rect width="500" height="320" rx="12" fill="#EDF1F5"/>
+  <polygon points="100,266 100,150 180,110 180,150 260,110 260,150 340,110 340,150 400,150 400,266" fill="#142D46"/>
+  <rect x="140" y="190" width="70" height="76" fill="#C49A50"/>
+  <rect x="255" y="185" width="90" height="36" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+  <rect x="355" y="64" width="24" height="86" fill="#334155"/>
+</svg>

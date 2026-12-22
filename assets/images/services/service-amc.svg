@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Annual Maintenance Contract AMC">
+  <rect width="600" height="400" rx="12" fill="#EEF2F6"/>
+  <rect x="40" y="40" width="520" height="320" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M300 84 L388 118 V186 C388 238 350 278 300 296 C250 278 212 238 212 186 V118 Z" fill="#142D46" stroke="#C49A50" stroke-width="4"/>
+  <path d="M268 190 L292 214 L336 162" fill="none" stroke="#C49A50" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="335" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#142D46">ANNUAL MAINTENANCE CONTRACT (AMC)</text>
+</svg>

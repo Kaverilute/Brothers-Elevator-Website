@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Hospital Elevator Illustration">
+  <rect width="600" height="420" rx="12" fill="#F0F5FA"/>
+  <rect x="115" y="44" width="370" height="332" rx="8" fill="#FFFFFF" stroke="#142D46" stroke-width="3"/>
+  <rect x="150" y="88" width="300" height="288" fill="#142D46"/>
+  <rect x="165" y="102" width="130" height="274" fill="#E6EEF6"/>
+  <rect x="305" y="102" width="130" height="274" fill="#E6EEF6"/>
+  <!-- Medical cross badge -->
+  <rect x="276" y="54" width="48" height="26" rx="4" fill="#142D46"/>
+  <path d="M296 60 H304 V64 H308 V70 H304 V74 H296 V70 H292 V64 H296 Z" fill="#C49A50"/>
+  <!-- Stretcher icon inside -->
+  <rect x="200" y="292" width="200" height="14" rx="4" fill="#142D46"/>
+  <circle cx="222" cy="316" r="8" fill="#C49A50"/>
+  <circle cx="378" cy="316" r="8" fill="#C49A50"/>
+  <text x="300" y="404" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#142D46">HOSPITAL ELEVATOR</text>
+</svg>

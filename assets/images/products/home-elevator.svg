@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Home Elevator Illustration">
+  <rect width="600" height="420" rx="12" fill="#F5F7FA"/>
+  <path d="M120 140 L300 42 L480 140" fill="none" stroke="#142D46" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="160" y="140" width="280" height="236" fill="#FFFFFF" stroke="#142D46" stroke-width="3"/>
+  <rect x="220" y="160" width="160" height="216" rx="6" fill="#142D46" stroke="#C49A50" stroke-width="2.5"/>
+  <rect x="236" y="178" width="128" height="165" rx="4" fill="#DCE6F1" fill-opacity="0.9"/>
+  <line x1="300" y1="178" x2="300" y2="343" stroke="#142D46" stroke-width="2"/>
+  <rect x="255" y="258" width="90" height="6" rx="3" fill="#C49A50"/>
+  <text x="300" y="404" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#142D46">HOME ELEVATOR</text>
+</svg>

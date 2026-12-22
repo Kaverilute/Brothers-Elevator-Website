@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="New Elevator Installation">
+  <rect width="600" height="400" rx="12" fill="#142D46"/>
+  <rect x="40" y="40" width="520" height="320" rx="8" fill="#1A3958" stroke="#C49A50" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="190" y="70" width="220" height="260" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="235" y="125" width="130" height="150" rx="6" fill="#C49A50"/>
+  <rect x="255" y="145" width="90" height="110" rx="3" fill="#142D46"/>
+  <path d="M300 85 V118 M288 97 L300 83 L312 97" stroke="#C49A50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="300" y="340" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">NEW ELEVATOR INSTALLATION</text>
+</svg>
